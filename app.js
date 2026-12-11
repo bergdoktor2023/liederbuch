@@ -1,9 +1,28 @@
 // Handy-Version: Songliste, Bearbeiten, Noten-Ansicht mit Autoscroll, QR-Code.
 import { api, fileUrl, bookUrl, exportBook, catalog } from './lokal.js';
 import qrcode from './qrcode.mjs';
+import * as drive from './drive.js';
 const view = document.getElementById('view');
 let songs = [];
 let cleanup = null;
+let driveMessage = '';
+let syncing = null;
+let syncDue = false;
+
+// Läuft höchstens einmal gleichzeitig; die Liste zeigt den Fortschritt.
+function syncDrive() {
+  const report = (text) => {
+    driveMessage = text;
+    const line = document.getElementById('driveStatus');
+    if (line) line.textContent = text;
+  };
+  syncing ||= drive.sync(report)
+    .then(report, (err) => report(err.message))
+    .finally(() => {
+      syncing = null;
+      if (!location.hash || location.hash === '#') route();
+    });
+}
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
@@ -82,6 +101,11 @@ function showList() {
 
   show(
     el('header', {}, el('h1', {}, '🎹 Notenpult'), el('a', { href: '#qr', className: 'button primary' }, 'QR-Code')),
+    drive.configured
+      ? el('div', { className: 'actions drive' },
+        el('button', { onclick: () => (drive.signedIn() ? syncDrive() : drive.signIn()) }, '↻ Aus Drive laden'),
+        el('p', { className: 'hint', id: 'driveStatus', role: 'status' }, driveMessage))
+      : null,
     search,
     el('p', { className: 'hint' }, 'Haken = im Programm (zum Durchblättern und im Liederbuch). Titel antippen = Noten abspielen.'),
     rows,
@@ -438,4 +462,6 @@ async function route() {
 
 window.addEventListener('hashchange', route);
 navigator.serviceWorker?.register('sw.js');
-route();
+// Beim Start abgleichen, solange die Anmeldung noch gilt.
+syncDue = drive.takeToken() || (drive.configured && drive.signedIn() && navigator.onLine);
+route().then(() => { if (syncDue) syncDrive(); });

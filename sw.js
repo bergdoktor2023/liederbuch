@@ -1,6 +1,6 @@
 // Macht die App ohne Internet nutzbar: erst das Netz, sonst die gespeicherte Fassung.
-const CACHE = 'notenpult-1';
-const FILES = ['./', 'index.html', 'app.js', 'app.css', 'lokal.js', 'programm.js', 'pdf.mjs', 'pdf.worker.mjs',
+const CACHE = 'notenpult-2';
+const FILES = ['./', 'index.html', 'app.js', 'app.css', 'lokal.js', 'programm.js', 'drive.js', 'drive-config.js', 'pdf.mjs', 'pdf.worker.mjs',
   'qrcode.mjs', 'lesen.html', 'lesen.js', 'lesen.css', 'buch.json', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', (e) => {

@@ -52,3 +52,6 @@ input:not([type=checkbox]):not([type=range]), textarea, select { width: 100%; pa
   body { background: #fff; }
   .noprint { display: none !important; }
 }
+
+.drive { margin: 0 0 12px; align-items: center; }
+.drive p { margin: 0; flex: 1; min-width: 140px; }
