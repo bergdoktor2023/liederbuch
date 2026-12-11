@@ -1,0 +1,607 @@
+{
+ "title": "Unser Liederbuch",
+ "songs": [
+  {
+   "n": 0,
+   "title": "(I Just) Died in Your Arms Tonight",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=(I%20Just)%20Died%20in%20Your%20Arms%20Tonight"
+  },
+  {
+   "n": 1,
+   "title": "(I've Had) The Time of My Life",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=(I've%20Had)%20The%20Time%20of%20My%20Life"
+  },
+  {
+   "n": 2,
+   "title": "10.000 Tränen",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=10.000%20Tr%C3%A4nen"
+  },
+  {
+   "n": 3,
+   "title": "A Girl Like You",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=A%20Girl%20Like%20You"
+  },
+  {
+   "n": 4,
+   "title": "A Kind of Magic",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=A%20Kind%20of%20Magic"
+  },
+  {
+   "n": 5,
+   "title": "Africa",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Africa"
+  },
+  {
+   "n": 6,
+   "title": "All You Need Is Love",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=All%20You%20Need%20Is%20Love"
+  },
+  {
+   "n": 7,
+   "title": "Amazing Grace",
+   "author": "Text: John Newton, 1779",
+   "text": "Amazing grace, how sweet the sound\nthat saved a wretch like me!\nI once was lost, but now am found,\nwas blind, but now I see.\n\n'Twas grace that taught my heart to fear,\nand grace my fears relieved;\nhow precious did that grace appear\nthe hour I first believed!\n\nThrough many dangers, toils and snares\nI have already come;\n'tis grace hath brought me safe thus far,\nand grace will lead me home.",
+   "link": ""
+  },
+  {
+   "n": 8,
+   "title": "Angels",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Angels"
+  },
+  {
+   "n": 9,
+   "title": "Behind Blue Eyes",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Behind%20Blue%20Eyes"
+  },
+  {
+   "n": 10,
+   "title": "Biene Maja",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Biene%20Maja"
+  },
+  {
+   "n": 11,
+   "title": "Biko",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Biko"
+  },
+  {
+   "n": 12,
+   "title": "Bochum",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Bochum"
+  },
+  {
+   "n": 13,
+   "title": "Buona Sera",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Buona%20Sera"
+  },
+  {
+   "n": 14,
+   "title": "Castle on the Hill",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Castle%20on%20the%20Hill"
+  },
+  {
+   "n": 15,
+   "title": "Cheerleader",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Cheerleader"
+  },
+  {
+   "n": 16,
+   "title": "Chicago",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Chicago"
+  },
+  {
+   "n": 17,
+   "title": "Cover Me in Sunshine",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Cover%20Me%20in%20Sunshine"
+  },
+  {
+   "n": 18,
+   "title": "Das Kufsteiner Lied - Die Perle Tirols",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Das%20Kufsteiner%20Lied%20-%20Die%20Perle%20Tirols"
+  },
+  {
+   "n": 19,
+   "title": "Day-O (Banana Boat Song)",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Day-O%20(Banana%20Boat%20Song)"
+  },
+  {
+   "n": 20,
+   "title": "Der gekaufte Drachen",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Der%20gekaufte%20Drachen"
+  },
+  {
+   "n": 21,
+   "title": "Despacito",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Despacito"
+  },
+  {
+   "n": 22,
+   "title": "Desperado",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Desperado"
+  },
+  {
+   "n": 23,
+   "title": "Die rote Sonne von Barbados",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Die%20rote%20Sonne%20von%20Barbados"
+  },
+  {
+   "n": 24,
+   "title": "Don't Stop Me Now",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Don't%20Stop%20Me%20Now"
+  },
+  {
+   "n": 25,
+   "title": "Don't Worry, Be Happy",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Don't%20Worry%2C%20Be%20Happy"
+  },
+  {
+   "n": 26,
+   "title": "El Condor Pasa",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=El%20Condor%20Pasa"
+  },
+  {
+   "n": 27,
+   "title": "Er hat ein knallrotes Gummiboot",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Er%20hat%20ein%20knallrotes%20Gummiboot"
+  },
+  {
+   "n": 28,
+   "title": "Fields of Gold",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Fields%20of%20Gold"
+  },
+  {
+   "n": 29,
+   "title": "Flugzeuge im Bauch",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Flugzeuge%20im%20Bauch"
+  },
+  {
+   "n": 30,
+   "title": "Free Fallin'",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Free%20Fallin'"
+  },
+  {
+   "n": 31,
+   "title": "Hallelujah",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Hallelujah"
+  },
+  {
+   "n": 32,
+   "title": "Happier",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Happier"
+  },
+  {
+   "n": 33,
+   "title": "Have You Ever Really Loved a Woman",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Have%20You%20Ever%20Really%20Loved%20a%20Woman"
+  },
+  {
+   "n": 34,
+   "title": "Hello (Turn Your Radio On)",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Hello%20(Turn%20Your%20Radio%20On)"
+  },
+  {
+   "n": 35,
+   "title": "I Believe I Can Fly",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=I%20Believe%20I%20Can%20Fly"
+  },
+  {
+   "n": 36,
+   "title": "I Just Called to Say I Love You",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=I%20Just%20Called%20to%20Say%20I%20Love%20You"
+  },
+  {
+   "n": 37,
+   "title": "I sing a Liad für di",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=I%20sing%20a%20Liad%20f%C3%BCr%20di"
+  },
+  {
+   "n": 38,
+   "title": "I Want to Know What Love Is",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=I%20Want%20to%20Know%20What%20Love%20Is"
+  },
+  {
+   "n": 39,
+   "title": "Imagine",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Imagine"
+  },
+  {
+   "n": 40,
+   "title": "Immortality",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Immortality"
+  },
+  {
+   "n": 41,
+   "title": "In the Air Tonight",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=In%20the%20Air%20Tonight"
+  },
+  {
+   "n": 42,
+   "title": "Into the Great Wide Open",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Into%20the%20Great%20Wide%20Open"
+  },
+  {
+   "n": 43,
+   "title": "Jolene",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Jolene"
+  },
+  {
+   "n": 44,
+   "title": "Junimond",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Junimond"
+  },
+  {
+   "n": 45,
+   "title": "Karma Chameleon",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Karma%20Chameleon"
+  },
+  {
+   "n": 46,
+   "title": "Kumbaya",
+   "author": "Traditionelles Spiritual",
+   "text": "Kumbaya, my Lord, kumbaya,\nkumbaya, my Lord, kumbaya,\nkumbaya, my Lord, kumbaya,\noh Lord, kumbaya.\n\nSomeone's singing, Lord, kumbaya,\nsomeone's singing, Lord, kumbaya,\nsomeone's singing, Lord, kumbaya,\noh Lord, kumbaya.\n\nSomeone's praying, Lord, kumbaya,\nsomeone's praying, Lord, kumbaya,\nsomeone's praying, Lord, kumbaya,\noh Lord, kumbaya.",
+   "link": ""
+  },
+  {
+   "n": 47,
+   "title": "La Le Lu",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=La%20Le%20Lu"
+  },
+  {
+   "n": 48,
+   "title": "Lady Madonna",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Lady%20Madonna"
+  },
+  {
+   "n": 49,
+   "title": "Michelle",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Michelle"
+  },
+  {
+   "n": 50,
+   "title": "Movie Star",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Movie%20Star"
+  },
+  {
+   "n": 51,
+   "title": "Ohne Dich (Schlaf ich heut Nacht nicht ein)",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Ohne%20Dich%20(Schlaf%20ich%20heut%20Nacht%20nicht%20ein)"
+  },
+  {
+   "n": 52,
+   "title": "Only Time",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Only%20Time"
+  },
+  {
+   "n": 53,
+   "title": "Only You",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Only%20You"
+  },
+  {
+   "n": 54,
+   "title": "Passenger",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Passenger"
+  },
+  {
+   "n": 55,
+   "title": "Piano Man",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Piano%20Man"
+  },
+  {
+   "n": 56,
+   "title": "Please Forgive Me",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Please%20Forgive%20Me"
+  },
+  {
+   "n": 57,
+   "title": "Rawhide",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Rawhide"
+  },
+  {
+   "n": 58,
+   "title": "Red Red Wine",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Red%20Red%20Wine"
+  },
+  {
+   "n": 59,
+   "title": "Rivers of Babylon",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Rivers%20of%20Babylon"
+  },
+  {
+   "n": 60,
+   "title": "Rose Garden",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Rose%20Garden"
+  },
+  {
+   "n": 61,
+   "title": "Sacrifice",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Sacrifice"
+  },
+  {
+   "n": 62,
+   "title": "Say You Say Me",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Say%20You%20Say%20Me"
+  },
+  {
+   "n": 63,
+   "title": "So schmeckt der Sommer",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=So%20schmeckt%20der%20Sommer"
+  },
+  {
+   "n": 64,
+   "title": "Somebody to Love",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Somebody%20to%20Love"
+  },
+  {
+   "n": 65,
+   "title": "Son of a Preacher Man",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Son%20of%20a%20Preacher%20Man"
+  },
+  {
+   "n": 66,
+   "title": "Summer of 69",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Summer%20of%2069"
+  },
+  {
+   "n": 67,
+   "title": "Supergirl",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Supergirl"
+  },
+  {
+   "n": 68,
+   "title": "Sweet Caroline",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Sweet%20Caroline"
+  },
+  {
+   "n": 69,
+   "title": "Sweet Dreams",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Sweet%20Dreams"
+  },
+  {
+   "n": 70,
+   "title": "Take My Breath Away",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Take%20My%20Breath%20Away"
+  },
+  {
+   "n": 71,
+   "title": "The Last Unicorn",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=The%20Last%20Unicorn"
+  },
+  {
+   "n": 72,
+   "title": "The Unforgiven",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=The%20Unforgiven"
+  },
+  {
+   "n": 73,
+   "title": "Titanium",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Titanium"
+  },
+  {
+   "n": 74,
+   "title": "Viva Forever",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Viva%20Forever"
+  },
+  {
+   "n": 75,
+   "title": "We Don't Need Another Hero",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=We%20Don't%20Need%20Another%20Hero"
+  },
+  {
+   "n": 76,
+   "title": "Where the Streets Have No Name",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Where%20the%20Streets%20Have%20No%20Name"
+  },
+  {
+   "n": 77,
+   "title": "Wicked Game",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Wicked%20Game"
+  },
+  {
+   "n": 78,
+   "title": "With a Little Help from My Friends",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=With%20a%20Little%20Help%20from%20My%20Friends"
+  },
+  {
+   "n": 79,
+   "title": "With or Without You",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=With%20or%20Without%20You"
+  },
+  {
+   "n": 80,
+   "title": "Wonderful Life",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=Wonderful%20Life"
+  },
+  {
+   "n": 81,
+   "title": "You Can Get It If You Really Want",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=You%20Can%20Get%20It%20If%20You%20Really%20Want"
+  },
+  {
+   "n": 82,
+   "title": "You Sang to Me",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=You%20Sang%20to%20Me"
+  },
+  {
+   "n": 83,
+   "title": "You Shook Me All Night Long",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=You%20Shook%20Me%20All%20Night%20Long"
+  },
+  {
+   "n": 84,
+   "title": "You're the First, the Last, My Everything",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=You're%20the%20First%2C%20the%20Last%2C%20My%20Everything"
+  },
+  {
+   "n": 85,
+   "title": "You're the One That I Want",
+   "author": "",
+   "text": "",
+   "link": "https://genius.com/search?q=You're%20the%20One%20That%20I%20Want"
+  }
+ ]
+}

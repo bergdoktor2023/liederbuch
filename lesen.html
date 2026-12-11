@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Liederbuch</title>
+  <link rel="stylesheet" href="lesen.css">
+</head>
+<body class="hell">
+  <header>
+    <button id="tocButton" aria-label="Inhaltsverzeichnis">☰</button>
+    <strong id="bookTitle">Liederbuch</strong>
+    <button id="markButton" aria-label="Lesezeichen setzen">☆</button>
+    <button id="settingsButton" aria-label="Darstellung">Aa</button>
+  </header>
+
+  <div id="viewport"><article id="book">Lädt …</article></div>
+
+  <footer>
+    <button id="prev" aria-label="Zurückblättern">‹</button>
+    <span id="progress"></span>
+    <button id="next" aria-label="Weiterblättern">›</button>
+  </footer>
+
+  <aside id="toc" hidden>
+    <h2>Inhalt</h2>
+    <ol id="tocList"></ol>
+    <h2>Lesezeichen</h2>
+    <ul id="markList"></ul>
+    <button class="close">Schließen</button>
+  </aside>
+
+  <aside id="settings" hidden>
+    <h2>Darstellung</h2>
+    <div class="row"><span>Schriftgröße</span><button id="smaller">A−</button><button id="bigger">A+</button></div>
+    <div class="row"><span>Farben</span><button data-theme="hell">Hell</button><button data-theme="sepia">Sepia</button><button data-theme="dunkel">Dunkel</button></div>
+    <div class="row"><span>Lesen</span><button data-mode="blaettern">Blättern</button><button data-mode="scrollen">Scrollen</button></div>
+    <button class="close">Schließen</button>
+  </aside>
+
+  <script type="module" src="lesen.js"></script>
+</body>
+</html>
